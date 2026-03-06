@@ -15,11 +15,11 @@ public class traintype {
     private String name;
 
     @NotBlank
-    @Size(max=25, message="Haulage mode cannot be greater than 100 characters")
+    @Size(max=25, message="Haulage mode cannot be greater than 25 characters")
     private String haulageMode;
 
     @NotBlank
-    @Size(max=25, message="Power mode cannot be greater than 100 characters")
+    @Size(max=25, message="Power mode cannot be greater than 25 characters")
     private String powerMode;
 
     // One should include the haulage mode (locomotive or multiple unit) as well as power mode (steam, diesel,electric, or battery powered)
